@@ -3,7 +3,7 @@
 
 ## Table Of Contents
 - [Exploits](#exploits)
-- [NoCl1p HUB/CLIENT(LINK DOESNT WORK :/)](#nocl1p-hub--client)
+- [NoCl1p HUB/CLIENT](#nocl1p-hubclient)
 - [Games](github.com/knoxinova/gn-math-htmls)
 - [CSHD](#cshd)
 
